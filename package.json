@@ -20,8 +20,8 @@
     "bench": "bin/bench"
   },
   "dependencies": {
-    "foreach": "git+https://github.com/jkroso/forEach.git#0.8.10",
-    "map": "git+https://github.com/jkroso/map.git#0.2.11",
+    "foreach": "jkroso/forEach#0.8.10",
+    "map": "jkroso/map#0.2.11",
     "commander": "^8.3.0",
     "cli-table": "^0.3.6",
     "result": "^1.0.3",
