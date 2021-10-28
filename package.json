@@ -14,14 +14,14 @@
   },
   "main": "./lib/b",
   "engines": {
-    "node": ">= 0.10.0"
+    "node": ">= 12"
   },
   "bin": {
     "bench": "bin/bench"
   },
   "dependencies": {
-    "foreach": "https://github.com/jkroso/forEach.git#0.8.10",
-    "map": "https://github.com/jkroso/map.git#0.2.11",
+    "foreach": "jkroso/forEach.git#0.8.10",
+    "map": "jkroso/map.git#0.2.11",
     "commander": "^8.3.0",
     "cli-table": "^0.3.6",
     "result": "^1.0.3",
