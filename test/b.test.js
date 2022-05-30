@@ -6,16 +6,10 @@
 var should = require('chai').should();
 
 /**
- * Benchmark
+ * Benchmark, Reporter
  */
 
-var Benchmark = require('../lib/benchmark');
-
-/**
- * Reporter
- */
-
-var Reporter = require('../lib/reporters/cli');
+var { Benchmark, Reporter } = require('..');
 
 /**
  * Subject

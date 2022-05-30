@@ -9,7 +9,7 @@
  *     -k defer
  */
 
-var Comparison = require('../../lib/comparison');
+var { Comparison } = require('../..');
 var fs = require('fs');
 
 var file = __dirname + '/bench.js';

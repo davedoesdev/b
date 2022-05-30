@@ -1,6 +1,6 @@
 
 var should = require('chai').should()
-  , Batch = require('../lib/batch')
+  , { Batch } = require('..')
 
 var sync = __dirname + '/support/sync-file.js'
 var async = __dirname + '/support/async-file.js'

@@ -8,7 +8,7 @@
  *     --cycles 100
  */
 
-var Comparison = require('../../lib/comparison')
+var { Comparison } = require('../..')
 
 var batch = new Comparison('requests', __dirname + '/request.js')
 	.as('request')

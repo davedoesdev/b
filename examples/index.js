@@ -1,5 +1,5 @@
 
-var co = require('result-co');
+var { default: co } = require('result-co');
 var b = require('../');
 
 /**

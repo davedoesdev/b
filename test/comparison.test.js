@@ -2,7 +2,6 @@
 var exec = require('child_process').exec
   , should = require('chai').should()
   , path = require('path')
-  , Comparison = require('../lib/comparison')
 
 describe('comparison', function () {
   it('should work with files', function (done) {

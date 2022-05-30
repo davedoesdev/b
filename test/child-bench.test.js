@@ -1,5 +1,5 @@
 
-var Bench = require('../lib/child-bench')
+var { ChildBench: Bench } = require('..')
 var should = require('chai').should()
 
 var sync = __dirname + '/support/sync-file.js'
@@ -22,7 +22,7 @@ describe('file bench', function () {
         res.name.should.equal('sync')
         res.total.should.be.a('number')
         res.iterations.should.equal(10)
-      }).node(done)
+      }).read(v => done(null, v))
     })
 
     it('should be able to call it more than once', function (done) {
@@ -33,7 +33,7 @@ describe('file bench', function () {
           b.should.be.a('object')
           a.should.not.equal(b)
         })
-      }).node(done)
+      }).read(v => done(null, v))
     })
 
     it('should handle async benchmarks', function (done) {
@@ -43,7 +43,7 @@ describe('file bench', function () {
         res.should.be.a('object')
         res.total.should.be.a('number')
           .and.be.within(80e6, 200e6)
-      }).node(done)
+      }).read(v => done(null, v))
     })
 
     it('should report errors', function(done){
@@ -84,7 +84,7 @@ describe('file bench', function () {
       bench.do(10).then(function(res){
         bench.close()
         res.should.be.a('object')
-      }).node(done)
+      }).read(v => done(null, v))
     })
 
     it('async', function(done){
@@ -93,7 +93,7 @@ describe('file bench', function () {
       bench.do(10).then(function(res){
         bench.close()
         res.should.be.a('object')
-      }).node(done)
+      }).read(v => done(null, v))
     })
   })
 
@@ -103,7 +103,7 @@ describe('file bench', function () {
       bench.do(10).then(function(res){
         bench.close()
         res.should.be.a('object')
-      }).node(done)
+      }).read(v => done(null, v))
     })
   })
 })

@@ -1,6 +1,6 @@
 {
   "name": "b",
-  "version": "3.0.0-preview",
+  "version": "4.0.0",
   "description": "Benchmarks for Node.js.",
   "keywords": [
     "benchmarks",
@@ -12,29 +12,48 @@
   "scripts": {
     "test": "make test"
   },
-  "main": "./lib/b",
+  "source": "lib/b.js",
+  "main": "lib/main.js",
+  "child_main": "lib/child-bench/main.js",
+  "examples_main": "examples/main.js",
   "engines": {
-    "node": ">= 12"
+    "node": ">= 14"
   },
   "bin": {
     "bench": "bin/bench"
   },
   "dependencies": {
-    "foreach": "jkroso/forEach#0.8.10",
-    "map": "jkroso/map#0.2.11",
-    "commander": "^9.2.0",
     "cli-table": "^0.3.11",
+    "commander": "^9.2.0",
+    "foreach": "jkroso/forEach#0.8.10",
+    "idgen": "^2.1.0",
+    "map": "jkroso/map#0.2.11",
     "result": "^2.0.9",
-    "result-type": "^1.0.0",
-    "idgen": "^2.1.0"
+    "result-type": "^1.0.0"
   },
   "devDependencies": {
-    "result-co": "^1.0.0",
+    "chai": "^4.3.6",
     "mocha": "^10.0.0",
-    "chai": "^4.3.6"
+    "parcel": "^2.6.0",
+    "result-co": "^1.0.0"
   },
   "files": [
     "lib",
     "bin"
-  ]
+  ],
+  "targets": {
+    "main": {
+      "includeNodeModules": true
+    },
+    "child_main": {
+      "source": "lib/child-bench/process.js",
+      "includeNodeModules": true,
+      "isLibrary": true
+    },
+    "examples_main": {
+      "source": "examples/index.js",
+      "includeNodeModules": true,
+      "isLibrary": true
+    }
+  }
 }
