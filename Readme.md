@@ -1,19 +1,4 @@
-[![Build Status](https://secure.travis-ci.org/vesln/b.png)](http://travis-ci.org/vesln/b)
-
-# Important Notice
-
-I'm no longer actively maintaining this project. If you are interested supporting it - [ping me on twitter](https://twitter.com/vesln).
-The only thing that I will ask you is to not change the API drastically. If you are planning on doing that - better start a brand new project.
-
-If you want me to transfer you only the name on npm, I'd be happy to only if the project **does not have any downloads on npm lately**. In case it's being
-downloaded, there are people that depend on it and might step up and start maintaining, so I will not transfer it to you, regardless if you want to release
-a new major version etc.
-
-If you have any other questions, let me know.
-
-Thanks!
-
-Veselin
+[![Build Status](https://github.com/davedoesdev/b/actions/workflows/ci.yml/badge.svg)](https://github.com/davedoesdev/b/actions/workflows/ci.yml)
 
 # B - Benchmarks for Node.js
 
@@ -21,9 +6,11 @@ Veselin
 
 B is small and elegant module for Node.js that makes benchmarking fun.
 
+Originally written by [Veselin Todorov](https://twitter.com/vesln).
+
 ## Features
 
-- Async, sync & parrallel benchmarks
+- Async, sync & parallel benchmarks
 - Streams
 - Reporters
 
@@ -32,62 +19,77 @@ B is small and elegant module for Node.js that makes benchmarking fun.
 ### Synchronous
 
 ```js
-var b = require('b');
+const b = require('@davedoesdev/b');
 
-b('Synchronous benchmark').run(100, function(i) {
-  // do stuff
-});
+b('Synchronous benchmark', function (i) {
+  for (let i = 0, len = 1000000; i < len; ++i);
+}).run(100);
 ```
 
 ### Asynchronous
 
 ```js
-var b = require('b');
+const b = require('@davedoesdev/b');
 
-b('Asynchronous benchmark').run(10, function(i, done) {
-  // do stuff
-  done();
-});
+b('Asynchronous benchmark', function (i, done) {
+  setTimeout(done, 10);
+}).run(10);
 ```
 
 ### Select a reporter
 
 ```js
-b('make pretty and print to console').reporter('cli')
-b('output json data').reporter('json')
+const b = require('@davedoesdev/b');
+
+b('make pretty and print to console', function (i) {
+  for (let i = 0, len = 1000000; i < len; ++i);
+}).reporter('cli').run(100); // default
+
+b('output json data', function (i) {
+  for (let i = 0, len = 1000000; i < len; ++i);
+}).reporter('json').run(100);
 ```
 
 ### Build your reporter
 
 ```js
-function Reporter() {};
+const b = require('@davedoesdev/b');
 
-Reporter.prototype.report = function(name, result, iterations) {
-  // report it
-};
+class Reporter {
+    report(name, result, iterations) {
+        console.log(name, result, iterations);
+    }
+}
 
-b('Custom reporter')
-  .reporter(new Reporter)
-  .run(10, function() {
-    // benchmark stuff
-  });
+b('Custom reporter', function () {
+  for (let i = 0, len = 1000000; i < len; ++i);
+}).reporter(new Reporter()).run(10);
 ```
 
-## Events
+### Multiple
 
-- start
-- stop
-- done
+```
+const b = require('@davedoesdev/b');
+
+b('sync and async')
+  .add('sync', function (i) {
+    const start = Date.now();
+    while (Date.now() - start < 10);
+  })
+  .add('async', function (i, done) {
+    setTimeout(done, 10);
+  })
+  .run(10);
+```
 
 ## Requirements
 
-- NPM (http://npmjs.org/)
-- Node.js 0.8 (http://nodejs.org/)
+- Node.js 14+ (http://nodejs.org/)
 
 ## Install
 
 ```
-$ npm install b
+$ npm install @davedoesdev/b
 ```
 
 ## Tests
@@ -101,21 +103,24 @@ $ make test
 
 ```
  project  : b
- repo age : 11 months ago
- active   : 5 days
- commits  : 46
- files    : 16
+ repo age : 10 years
+ active   : 28 days
+ commits  : 132
+ files    : 60
  authors  :
-    29	Veselin Todorov         63.0%
-    16	jkroso                  34.8%
-     1	Jakeb                   2.2%
+    47	jkroso           35.6%
+    34	David Halls      25.8%
+    32	Veselin Todorov  24.2%
+    18	Jake Rosoman     13.6%
+     1	Jakeb            0.8%
 ```
 
 ## License
 
 MIT License
 
-Copyright (C) 2012 Veselin Todorov
+Copyright (C) 2012 Veselin Todorov  
+Copyright (C) 2022 David Halls
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
