@@ -1,6 +1,6 @@
 {
   "name": "@davedoesdev/b",
-  "version": "4.0.2",
+  "version": "5.0.0",
   "description": "Benchmarks for Node.js.",
   "keywords": [
     "benchmarks",
@@ -17,14 +17,14 @@
   "child_main": "lib/child-bench/main.js",
   "examples_main": "examples/main.js",
   "engines": {
-    "node": ">= 14"
+    "node": ">= 16"
   },
   "bin": {
     "bench": "bin/bench"
   },
   "dependencies": {
     "cli-table": "^0.3.11",
-    "commander": "^9.4.0",
+    "commander": "^10.0.1",
     "foreach": "jkroso/forEach#0.8.10",
     "idgen": "^2.1.0",
     "map": "jkroso/map#0.2.11",
@@ -32,9 +32,9 @@
     "result-type": "^1.0.0"
   },
   "devDependencies": {
-    "chai": "^4.3.6",
-    "mocha": "^10.0.0",
-    "parcel": "^2.7.0",
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0",
+    "parcel": "^2.8.3",
     "result-co": "^1.0.0"
   },
   "files": [
