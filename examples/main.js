@@ -127,13 +127,13 @@ if ($3bb347d94bc6b420$var$parcelRequire == null) {
     };
     $3bb347d94bc6b420$var$$parcel$global["parcelRequire0a1e"] = $3bb347d94bc6b420$var$parcelRequire;
 }
-$3bb347d94bc6b420$var$parcelRequire.register("dyJh4", function(module1, exports) {
-    var $9df191e685c537b3$var$__dirname1 = $fuMQO$path.resolve($3bb347d94bc6b420$var$$parcel$__dirname, "child-bench");
-    var $9df191e685c537b3$require$fork = $fuMQO$child_process.fork;
-    var $bdN76 = $3bb347d94bc6b420$var$parcelRequire("bdN76");
-    var $9df191e685c537b3$require$Result = $bdN76.default;
-    var $4gS2l = $3bb347d94bc6b420$var$parcelRequire("4gS2l");
-    var $9df191e685c537b3$var$runner = $9df191e685c537b3$var$__dirname1 + "/main.js";
+$3bb347d94bc6b420$var$parcelRequire.register("9XK2q", function(module1, exports) {
+    var $740d55f18c39b2af$var$$parcel$__dirname = $fuMQO$path.resolve($3bb347d94bc6b420$var$$parcel$__dirname, "child-bench");
+    var $740d55f18c39b2af$require$fork = $fuMQO$child_process.fork;
+    var $2XxU3 = $3bb347d94bc6b420$var$parcelRequire("2XxU3");
+    var $740d55f18c39b2af$require$Result = $2XxU3.default;
+    var $k4ad6 = $3bb347d94bc6b420$var$parcelRequire("k4ad6");
+    var $740d55f18c39b2af$var$runner = $740d55f18c39b2af$var$$parcel$__dirname + "/main.js";
     /**
  * create benchmark that runs in a separate process
  * implements a similar API to benchmark.js
@@ -141,7 +141,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("dyJh4", function(module1, exports)
  * @param {String} name
  * @param {String} file absolute path
  * @param {Object} [opts]
- */ function $9df191e685c537b3$var$ChildBench(name, file, opts) {
+ */ function $740d55f18c39b2af$var$ChildBench(name, file, opts) {
         opts || (opts = {});
         var args = [
             file
@@ -154,7 +154,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("dyJh4", function(module1, exports)
             subject: opts.subject
         };
         var reqs = this.requests = {};
-        this.child = $9df191e685c537b3$require$fork($9df191e685c537b3$var$runner, args, options).on("message", function(msg) {
+        this.child = $740d55f18c39b2af$require$fork($740d55f18c39b2af$var$runner, args, options).on("message", function(msg) {
             var result = reqs[msg.id];
             msg.value.name = name;
             switch(msg.type){
@@ -179,9 +179,9 @@ $3bb347d94bc6b420$var$parcelRequire.register("dyJh4", function(module1, exports)
  *
  * @param {Number} [iters=1000]
  * @return {Promise} for the timing info
- */ $9df191e685c537b3$var$ChildBench.prototype.do = function(iters) {
-        var reqID = $4gS2l();
-        var result = this.requests[reqID] = new $9df191e685c537b3$require$Result("pending");
+ */ $740d55f18c39b2af$var$ChildBench.prototype.do = function(iters) {
+        var reqID = $k4ad6();
+        var result = this.requests[reqID] = new $740d55f18c39b2af$require$Result("pending");
         this.child.send({
             type: "run",
             id: reqID,
@@ -191,19 +191,19 @@ $3bb347d94bc6b420$var$parcelRequire.register("dyJh4", function(module1, exports)
     };
     /**
  * clean up the child process
- */ $9df191e685c537b3$var$ChildBench.prototype.close = function() {
+ */ $740d55f18c39b2af$var$ChildBench.prototype.close = function() {
         this.child.disconnect();
         this.child.kill("SIGKILL");
     };
-    module1.exports = $9df191e685c537b3$var$ChildBench;
+    module1.exports = $740d55f18c39b2af$var$ChildBench;
 });
-$3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports) {
-    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "default", ()=>$82b7018940ae2e5d$export$2e2bcd8739ae039);
-    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "when", ()=>$82b7018940ae2e5d$export$a55877ca9db47377);
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $gL7Hb = $3bb347d94bc6b420$var$parcelRequire("gL7Hb");
-    var $lmY23 = $3bb347d94bc6b420$var$parcelRequire("lmY23");
-    class $82b7018940ae2e5d$export$2e2bcd8739ae039 extends $gL7Hb.default {
+$3bb347d94bc6b420$var$parcelRequire.register("2XxU3", function(module1, exports) {
+    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "default", ()=>$227b63e44d3acaac$export$2e2bcd8739ae039);
+    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "when", ()=>$227b63e44d3acaac$export$a55877ca9db47377);
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $cbqpP = $3bb347d94bc6b420$var$parcelRequire("cbqpP");
+    var $bDzIA = $3bb347d94bc6b420$var$parcelRequire("bDzIA");
+    class $227b63e44d3acaac$export$2e2bcd8739ae039 extends $cbqpP.default {
         /**
   * Create a Result for a transformation of the value
   * of `this` Result
@@ -219,13 +219,13 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
                 case "done":
                     if (!onValue) return this;
                     try {
-                        return $82b7018940ae2e5d$export$8c14e57e778d3873(onValue.call(this, this.value));
+                        return $227b63e44d3acaac$export$8c14e57e778d3873(onValue.call(this, this.value));
                     } catch (e) {
-                        return $82b7018940ae2e5d$export$7ab64d539530aa6c(e);
+                        return $227b63e44d3acaac$export$7ab64d539530aa6c(e);
                     }
                 default:
-                    const x = $82b7018940ae2e5d$export$264e3233dc30e054();
-                    this.listen($82b7018940ae2e5d$var$handle(x, onValue, "write", this), $82b7018940ae2e5d$var$handle(x, onError, "error", this));
+                    const x = $227b63e44d3acaac$export$264e3233dc30e054();
+                    this.listen($227b63e44d3acaac$var$handle(x, onValue, "write", this), $227b63e44d3acaac$var$handle(x, onError, "error", this));
                     return x;
             }
         }
@@ -249,24 +249,24 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
             return this.then((obj)=>obj[attr]);
         }
     }
-    const $82b7018940ae2e5d$export$7ab64d539530aa6c = (reason)=>new $82b7018940ae2e5d$export$2e2bcd8739ae039("fail", reason);
-    const $82b7018940ae2e5d$export$4997ffc0176396a6 = (value)=>new $82b7018940ae2e5d$export$2e2bcd8739ae039("done", value);
-    const $82b7018940ae2e5d$export$264e3233dc30e054 = ()=>new $82b7018940ae2e5d$export$2e2bcd8739ae039("pending");
-    const $82b7018940ae2e5d$export$8c14e57e778d3873 = (value1)=>{
-        if (!(value1 instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD))) return $82b7018940ae2e5d$var$isPromise(value1) ? $82b7018940ae2e5d$export$327e77ccbb4685d0(value1) : $82b7018940ae2e5d$export$4997ffc0176396a6(value1);
-        if (value1 instanceof $82b7018940ae2e5d$export$2e2bcd8739ae039) return value1;
-        switch(value1.state){
+    const $227b63e44d3acaac$export$7ab64d539530aa6c = (reason)=>new $227b63e44d3acaac$export$2e2bcd8739ae039("fail", reason);
+    const $227b63e44d3acaac$export$4997ffc0176396a6 = (value)=>new $227b63e44d3acaac$export$2e2bcd8739ae039("done", value);
+    const $227b63e44d3acaac$export$264e3233dc30e054 = ()=>new $227b63e44d3acaac$export$2e2bcd8739ae039("pending");
+    const $227b63e44d3acaac$export$8c14e57e778d3873 = (value)=>{
+        if (!(value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx))) return $227b63e44d3acaac$var$isPromise(value) ? $227b63e44d3acaac$export$327e77ccbb4685d0(value) : $227b63e44d3acaac$export$4997ffc0176396a6(value);
+        if (value instanceof $227b63e44d3acaac$export$2e2bcd8739ae039) return value;
+        switch(value.state){
             case "done":
-                return $82b7018940ae2e5d$export$4997ffc0176396a6(value1.value);
+                return $227b63e44d3acaac$export$4997ffc0176396a6(value.value);
             case "fail":
-                return $82b7018940ae2e5d$export$7ab64d539530aa6c(value1.value);
+                return $227b63e44d3acaac$export$7ab64d539530aa6c(value.value);
         }
-        const result = $82b7018940ae2e5d$export$264e3233dc30e054();
-        value1.listen((value)=>result.write(value), (error)=>result.error(error));
+        const result = $227b63e44d3acaac$export$264e3233dc30e054();
+        value.listen((value)=>result.write(value), (error)=>result.error(error));
         return result;
     };
-    const $82b7018940ae2e5d$export$327e77ccbb4685d0 = (promise)=>{
-        const result = $82b7018940ae2e5d$export$264e3233dc30e054();
+    const $227b63e44d3acaac$export$327e77ccbb4685d0 = (promise)=>{
+        const result = $227b63e44d3acaac$export$264e3233dc30e054();
         promise.then((value)=>result.write(value), (error)=>result.error(error));
         return result;
     };
@@ -281,15 +281,15 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
  * @param {String} method
  * @return {Function}
  * @api private
- */ const $82b7018940ae2e5d$var$handle = (result, fn, method, ctx)=>typeof fn != "function" ? (x)=>result[method](x) : (x)=>{
+ */ const $227b63e44d3acaac$var$handle = (result, fn, method, ctx)=>typeof fn != "function" ? (x)=>result[method](x) : (x)=>{
             try {
-                $82b7018940ae2e5d$export$c9b234447cf4ef7c(fn.call(ctx, x), result);
+                $227b63e44d3acaac$export$c9b234447cf4ef7c(fn.call(ctx, x), result);
             } catch (e) {
                 result.error(e);
             }
         };
-    const $82b7018940ae2e5d$export$a55877ca9db47377 = (value, onValue, onError)=>{
-        if (value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD)) switch(value.state){
+    const $227b63e44d3acaac$export$a55877ca9db47377 = (value, onValue, onError)=>{
+        if (value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx)) switch(value.state){
             case "fail":
                 if (!onError) return value;
                 onValue = onError;
@@ -299,25 +299,25 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
                 value = value.value;
                 break;
             default:
-                const x = $82b7018940ae2e5d$export$264e3233dc30e054();
-                value.listen($82b7018940ae2e5d$var$handle(x, onValue, "write"), $82b7018940ae2e5d$var$handle(x, onError, "error"));
+                const x = $227b63e44d3acaac$export$264e3233dc30e054();
+                value.listen($227b63e44d3acaac$var$handle(x, onValue, "write"), $227b63e44d3acaac$var$handle(x, onError, "error"));
                 // unbox if possible
                 return x.state == "done" ? x.value : x;
         }
-        if ($82b7018940ae2e5d$var$isPromise(value)) return value.then(onValue, onError);
+        if ($227b63e44d3acaac$var$isPromise(value)) return value.then(onValue, onError);
         if (!onValue) return value;
         try {
             return onValue(value);
         } catch (e) {
-            return $82b7018940ae2e5d$export$7ab64d539530aa6c(e);
+            return $227b63e44d3acaac$export$7ab64d539530aa6c(e);
         }
     };
-    const $82b7018940ae2e5d$export$aafa59e2e03f2942 = (value, onValue, onError)=>{
-        if (value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD)) value.read(onValue, onError);
+    const $227b63e44d3acaac$export$aafa59e2e03f2942 = (value, onValue, onError)=>{
+        if (value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx)) value.read(onValue, onError);
         else onValue(value);
     };
-    const $82b7018940ae2e5d$export$c9b234447cf4ef7c = (a, b)=>{
-        if (a instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD)) switch(a.state){
+    const $227b63e44d3acaac$export$c9b234447cf4ef7c = (a, b)=>{
+        if (a instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx)) switch(a.state){
             case "done":
                 b.write(a.value);
                 break;
@@ -327,50 +327,50 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
             default:
                 a.listen((value)=>b.write(value), (error)=>b.error(error));
         }
-        else if ($82b7018940ae2e5d$var$isPromise(a)) a.then((value)=>b.write(value), (error)=>b.error(error));
+        else if ($227b63e44d3acaac$var$isPromise(a)) a.then((value)=>b.write(value), (error)=>b.error(error));
         else b.write(a);
     };
     // thanks to babel `x instanceof Promise` is unreliable
-    const $82b7018940ae2e5d$var$isPromise = (value)=>value && typeof value.then == "function";
-    const $82b7018940ae2e5d$export$c1d3dacf4f169228 = (value)=>{
-        if (!(value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD))) return value;
+    const $227b63e44d3acaac$var$isPromise = (value)=>value && typeof value.then == "function";
+    const $227b63e44d3acaac$export$c1d3dacf4f169228 = (value)=>{
+        if (!(value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx))) return value;
         if (value.state == "done") return value.value;
         if (value.state == "fail") throw value.value;
         throw new Error("can't unbox a pending result");
     };
-    const $82b7018940ae2e5d$export$920fedc040fde199 = (value)=>{
-        if (!(value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD))) return value;
+    const $227b63e44d3acaac$export$920fedc040fde199 = (value)=>{
+        if (!(value instanceof /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx))) return value;
         if (value.state == "done") return value.value;
         if (value.state == "fail") throw value.value;
         return value;
     };
-    const $82b7018940ae2e5d$var$memoize = (fn)=>(value, seen = new Map)=>{
+    const $227b63e44d3acaac$var$memoize = (fn)=>(value, seen = new Map)=>{
             if (seen.has(value)) return seen.get(value);
             return fn(value, seen);
         };
-    const $82b7018940ae2e5d$export$3e865149d374c151 = $82b7018940ae2e5d$var$memoize((value, seen)=>{
-        if (value instanceof $82b7018940ae2e5d$export$2e2bcd8739ae039) return value.then((v)=>$82b7018940ae2e5d$export$3e865149d374c151(v, seen));
-        if ($82b7018940ae2e5d$var$isPromise(value)) return $82b7018940ae2e5d$export$a55877ca9db47377($82b7018940ae2e5d$export$327e77ccbb4685d0(value), (v)=>$82b7018940ae2e5d$export$3e865149d374c151(v, seen));
-        const fn = $82b7018940ae2e5d$export$3e865149d374c151[(0, $lmY23.default)(value)];
+    const $227b63e44d3acaac$export$3e865149d374c151 = $227b63e44d3acaac$var$memoize((value, seen)=>{
+        if (value instanceof $227b63e44d3acaac$export$2e2bcd8739ae039) return value.then((v)=>$227b63e44d3acaac$export$3e865149d374c151(v, seen));
+        if ($227b63e44d3acaac$var$isPromise(value)) return $227b63e44d3acaac$export$a55877ca9db47377($227b63e44d3acaac$export$327e77ccbb4685d0(value), (v)=>$227b63e44d3acaac$export$3e865149d374c151(v, seen));
+        const fn = $227b63e44d3acaac$export$3e865149d374c151[(0, $bDzIA.default)(value)];
         return fn ? fn(value, seen) : value;
     });
-    $82b7018940ae2e5d$export$3e865149d374c151.object = (value2, seen)=>{
-        const copy1 = Object.create(value2);
-        seen.set(value2, copy1);
-        return Object.keys(value2).reduce((copy2, key)=>$82b7018940ae2e5d$export$a55877ca9db47377(copy2, (copy)=>$82b7018940ae2e5d$export$a55877ca9db47377($82b7018940ae2e5d$export$3e865149d374c151(value2[key], seen), (value)=>{
+    $227b63e44d3acaac$export$3e865149d374c151.object = (value, seen)=>{
+        const copy = Object.create(value);
+        seen.set(value, copy);
+        return Object.keys(value).reduce((copy, key)=>$227b63e44d3acaac$export$a55877ca9db47377(copy, (copy)=>$227b63e44d3acaac$export$a55877ca9db47377($227b63e44d3acaac$export$3e865149d374c151(value[key], seen), (value)=>{
                     copy[key] = value;
                     return copy;
-                })), copy1);
+                })), copy);
     };
-    $82b7018940ae2e5d$export$3e865149d374c151.array = (values, seen)=>{
-        const copy3 = new Array(values.length);
-        seen.set(values, copy3);
-        return values.reduce((copy4, value3, index)=>$82b7018940ae2e5d$export$a55877ca9db47377(copy4, (copy)=>$82b7018940ae2e5d$export$a55877ca9db47377($82b7018940ae2e5d$export$3e865149d374c151(value3, seen), (value)=>{
+    $227b63e44d3acaac$export$3e865149d374c151.array = (values, seen)=>{
+        const copy = new Array(values.length);
+        seen.set(values, copy);
+        return values.reduce((copy, value, index)=>$227b63e44d3acaac$export$a55877ca9db47377(copy, (copy)=>$227b63e44d3acaac$export$a55877ca9db47377($227b63e44d3acaac$export$3e865149d374c151(value, seen), (value)=>{
                     copy[index] = value;
                     return copy;
-                })), copy3);
+                })), copy);
     };
-    class $82b7018940ae2e5d$export$85f6557964517f1a extends $82b7018940ae2e5d$export$2e2bcd8739ae039 {
+    class $227b63e44d3acaac$export$85f6557964517f1a extends $227b63e44d3acaac$export$2e2bcd8739ae039 {
         constructor(fn){
             super("pending");
             this.onNeed = fn;
@@ -389,24 +389,24 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
             if (this.needed === false) {
                 this.needed = true;
                 try {
-                    $82b7018940ae2e5d$export$c9b234447cf4ef7c(this.onNeed(), this);
+                    $227b63e44d3acaac$export$c9b234447cf4ef7c(this.onNeed(), this);
                 } catch (e) {
                     this.error(e);
                 }
             }
         }
     }
-    const $82b7018940ae2e5d$export$260e5c0943f31606 = (onNeed)=>{
+    const $227b63e44d3acaac$export$260e5c0943f31606 = (onNeed)=>{
         switch(onNeed.length){
             case 2:
-                return new $82b7018940ae2e5d$export$85f6557964517f1a(function() {
-                    const res = $82b7018940ae2e5d$export$264e3233dc30e054();
+                return new $227b63e44d3acaac$export$85f6557964517f1a(function() {
+                    const res = $227b63e44d3acaac$export$264e3233dc30e054();
                     onNeed.call(this, (v)=>res.write(v), (e)=>res.error(e));
                     return res;
                 });
             case 1:
-                return new $82b7018940ae2e5d$export$85f6557964517f1a(function() {
-                    const result = $82b7018940ae2e5d$export$264e3233dc30e054();
+                return new $227b63e44d3acaac$export$85f6557964517f1a(function() {
+                    const result = $227b63e44d3acaac$export$264e3233dc30e054();
                     onNeed.call(this, (error, value)=>{
                         if (error != null) result.error(error);
                         else result.write(value);
@@ -414,18 +414,18 @@ $3bb347d94bc6b420$var$parcelRequire.register("bdN76", function(module1, exports)
                     return result;
                 });
             default:
-                return new $82b7018940ae2e5d$export$85f6557964517f1a(onNeed);
+                return new $227b63e44d3acaac$export$85f6557964517f1a(onNeed);
         }
     };
 });
-$3bb347d94bc6b420$var$parcelRequire.register("aSFhD", function(module1, exports) {
+$3bb347d94bc6b420$var$parcelRequire.register("3oNNx", function(module1, exports) {
     module1.exports = function Result() {};
 });
-$3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports) {
-    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "default", ()=>$c337014b321c4395$export$2e2bcd8739ae039);
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $8nOcq = $3bb347d94bc6b420$var$parcelRequire("8nOcq");
-    class $c337014b321c4395$export$2e2bcd8739ae039 extends /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($aSFhD) {
+$3bb347d94bc6b420$var$parcelRequire.register("cbqpP", function(module1, exports) {
+    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "default", ()=>$8deb00add43d290f$export$2e2bcd8739ae039);
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $4x3eu = $3bb347d94bc6b420$var$parcelRequire("4x3eu");
+    class $8deb00add43d290f$export$2e2bcd8739ae039 extends /*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($3oNNx) {
         constructor(state, value){
             super();
             this.state = state;
@@ -440,7 +440,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports)
             if (this.state == "pending") {
                 this.state = "done";
                 this.value = value;
-                this._onValue && $c337014b321c4395$var$run(this, this._onValue);
+                this._onValue && $8deb00add43d290f$var$run(this, this._onValue);
             }
             return this;
         }
@@ -453,7 +453,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports)
             if (this.state == "pending") {
                 this.state = "fail";
                 this.value = reason;
-                this._onError && $c337014b321c4395$var$run(this, this._onError);
+                this._onError && $8deb00add43d290f$var$run(this, this._onError);
             }
             return this;
         }
@@ -466,14 +466,14 @@ $3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports)
   */ read(onValue, onError) {
             switch(this.state){
                 case "done":
-                    onValue && $c337014b321c4395$var$runFn(this, onValue);
+                    onValue && $8deb00add43d290f$var$runFn(this, onValue);
                     break;
                 case "fail":
-                    if (onError) $c337014b321c4395$var$runFn(this, onError);
-                    else $c337014b321c4395$var$rethrow(this.value);
+                    if (onError) $8deb00add43d290f$var$runFn(this, onError);
+                    else $8deb00add43d290f$var$rethrow(this.value);
                     break;
                 default:
-                    this.listen(onValue, onError || $c337014b321c4395$var$rethrow);
+                    this.listen(onValue, onError || $8deb00add43d290f$var$rethrow);
             }
             return this;
         }
@@ -484,11 +484,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports)
   * @param {Function} onError
   * @return {this}
   */ listen(onValue, onError) {
-            onValue && $c337014b321c4395$var$listen(this, "_onValue", onValue);
-            onError && $c337014b321c4395$var$listen(this, "_onError", onError);
+            onValue && $8deb00add43d290f$var$listen(this, "_onValue", onValue);
+            onError && $8deb00add43d290f$var$listen(this, "_onError", onError);
         }
     }
-    const $c337014b321c4395$var$listen = (obj, prop, fn)=>{
+    const $8deb00add43d290f$var$listen = (obj, prop, fn)=>{
         var fns = obj[prop];
         if (!fns) obj[prop] = fn;
         else if (typeof fns == "function") obj[prop] = [
@@ -503,9 +503,9 @@ $3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports)
  * @param {Function} fns
  * @param {ctx} Result
  * @api private
- */ const $c337014b321c4395$var$run = (ctx, fns)=>{
-        if (typeof fns == "function") $c337014b321c4395$var$runFn(ctx, fns);
-        else for(var i = 0, len = fns.length; i < len;)$c337014b321c4395$var$runFn(ctx, fns[i++]);
+ */ const $8deb00add43d290f$var$run = (ctx, fns)=>{
+        if (typeof fns == "function") $8deb00add43d290f$var$runFn(ctx, fns);
+        else for(var i = 0, len = fns.length; i < len;)$8deb00add43d290f$var$runFn(ctx, fns[i++]);
     };
     /**
  * run `fn` and re-throw any errors with a clean
@@ -524,18 +524,18 @@ $3bb347d94bc6b420$var$parcelRequire.register("gL7Hb", function(module1, exports)
  *
  * @param {Result} ctx
  * @param {Function} fn
- */ const $c337014b321c4395$var$runFn = (ctx, fn)=>{
+ */ const $8deb00add43d290f$var$runFn = (ctx, fn)=>{
         try {
             fn(ctx.value);
         } catch (e) {
-            $c337014b321c4395$var$rethrow(e);
+            $8deb00add43d290f$var$rethrow(e);
         }
     };
-    const $c337014b321c4395$var$rethrow = (error)=>/*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($8nOcq)(()=>{
+    const $8deb00add43d290f$var$rethrow = (error)=>/*@__PURE__*/ $3bb347d94bc6b420$var$$parcel$interopDefault($4x3eu)(()=>{
             throw error;
         });
 });
-$3bb347d94bc6b420$var$parcelRequire.register("8nOcq", function(module1, exports) {
+$3bb347d94bc6b420$var$parcelRequire.register("4x3eu", function(module1, exports) {
     "use strict";
     if (typeof setImmediate == "function") module1.exports = function(f) {
         setImmediate(f);
@@ -545,28 +545,28 @@ $3bb347d94bc6b420$var$parcelRequire.register("8nOcq", function(module1, exports)
         setTimeout(f);
     };
     else {
-        var $61a7693ec3288357$var$q = [];
+        var $34ccc074c7be99a5$var$q = [];
         window.addEventListener("message", function() {
             var i = 0;
-            while(i < $61a7693ec3288357$var$q.length)try {
-                $61a7693ec3288357$var$q[i++]();
+            while(i < $34ccc074c7be99a5$var$q.length)try {
+                $34ccc074c7be99a5$var$q[i++]();
             } catch (e) {
-                $61a7693ec3288357$var$q = $61a7693ec3288357$var$q.slice(i);
+                $34ccc074c7be99a5$var$q = $34ccc074c7be99a5$var$q.slice(i);
                 window.postMessage("tic!", "*");
                 throw e;
             }
-            $61a7693ec3288357$var$q.length = 0;
+            $34ccc074c7be99a5$var$q.length = 0;
         }, true);
         module1.exports = function(fn) {
-            if (!$61a7693ec3288357$var$q.length) window.postMessage("tic!", "*");
-            $61a7693ec3288357$var$q.push(fn);
+            if (!$34ccc074c7be99a5$var$q.length) window.postMessage("tic!", "*");
+            $34ccc074c7be99a5$var$q.push(fn);
         };
     }
 });
-$3bb347d94bc6b420$var$parcelRequire.register("lmY23", function(module1, exports) {
-    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "default", ()=>$f8ea382f2f3e9a70$export$2e2bcd8739ae039);
-    const $f8ea382f2f3e9a70$var$toString = {}.toString;
-    const $f8ea382f2f3e9a70$var$DomNode = typeof window != "undefined" ? window.Node : Function // could be any function
+$3bb347d94bc6b420$var$parcelRequire.register("bDzIA", function(module1, exports) {
+    $3bb347d94bc6b420$var$$parcel$export(module1.exports, "default", ()=>$878f0b1c3bb3f065$export$2e2bcd8739ae039);
+    const $878f0b1c3bb3f065$var$toString = {}.toString;
+    const $878f0b1c3bb3f065$var$DomNode = typeof window != "undefined" ? window.Node : Function // could be any function
     ;
     /**
  * Return the type of `val`.
@@ -574,18 +574,18 @@ $3bb347d94bc6b420$var$parcelRequire.register("lmY23", function(module1, exports)
  * @param {Mixed} val
  * @return {String}
  * @api public
- */ function $f8ea382f2f3e9a70$var$type(x) {
-        var type1 = typeof x;
-        if (type1 != "object") return type1;
-        type1 = $f8ea382f2f3e9a70$export$b14ad400b1d09e0f[$f8ea382f2f3e9a70$var$toString.call(x)];
-        if (type1 == "object") {
+ */ function $878f0b1c3bb3f065$var$type(x) {
+        var type = typeof x;
+        if (type != "object") return type;
+        type = $878f0b1c3bb3f065$export$b14ad400b1d09e0f[$878f0b1c3bb3f065$var$toString.call(x)];
+        if (type == "object") {
             // in case they have been polyfilled
             if (x instanceof Map) return "map";
             if (x instanceof Set) return "set";
             return "object";
         }
-        if (type1) return type1;
-        if (x instanceof $f8ea382f2f3e9a70$var$DomNode) switch(x.nodeType){
+        if (type) return type;
+        if (x instanceof $878f0b1c3bb3f065$var$DomNode) switch(x.nodeType){
             case 1:
                 return "element";
             case 3:
@@ -598,7 +598,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("lmY23", function(module1, exports)
                 return "dom-node";
         }
     }
-    const $f8ea382f2f3e9a70$export$b14ad400b1d09e0f = {
+    const $878f0b1c3bb3f065$export$b14ad400b1d09e0f = {
         "[object Function]": "function",
         "[object Date]": "date",
         "[object RegExp]": "regexp",
@@ -622,9 +622,9 @@ $3bb347d94bc6b420$var$parcelRequire.register("lmY23", function(module1, exports)
         "[object File]": "file",
         "[object Blob]": "blob"
     };
-    var $f8ea382f2f3e9a70$export$2e2bcd8739ae039 = $f8ea382f2f3e9a70$var$type;
+    var $878f0b1c3bb3f065$export$2e2bcd8739ae039 = $878f0b1c3bb3f065$var$type;
 });
-$3bb347d94bc6b420$var$parcelRequire.register("4gS2l", function(module1, exports) {
+$3bb347d94bc6b420$var$parcelRequire.register("k4ad6", function(module1, exports) {
     /**
  * id generator
  * ------------
@@ -635,7 +635,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("4gS2l", function(module1, exports)
  * @param [buf] {Buffer} Buffer to use to encode the output. If undefined, will use random bytes.
  * @return {String} A base64url string representing the input buffer or random bytes,
  *   trimmed to the length specified.
- */ function $31c2929b97896995$var$idgen(len, buf) {
+ */ function $e9bc19f38ded7a3f$var$idgen(len, buf) {
         if (Buffer.isBuffer(len)) {
             buf = len;
             len = 0;
@@ -647,12 +647,12 @@ $3bb347d94bc6b420$var$parcelRequire.register("4gS2l", function(module1, exports)
         }
         return buf.toString("base64").replace(/\//g, "_").replace(/\+/g, "-").replace(/=/g, "").substr(0, len || undefined);
     }
-    module1.exports = $31c2929b97896995$var$idgen;
+    module1.exports = $e9bc19f38ded7a3f$var$idgen;
 });
-$3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports) {
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $1FaDj = $3bb347d94bc6b420$var$parcelRequire("1FaDj");
-    var listen = $1FaDj.prototype.listen;
+$3bb347d94bc6b420$var$parcelRequire.register("lC0pm", function(module1, exports) {
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $f7pAz = $3bb347d94bc6b420$var$parcelRequire("f7pAz");
+    var listen = $f7pAz.prototype.listen;
     /**
  * expose `Result`
  */ module1.exports = exports = Result;
@@ -660,7 +660,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  * expose helpers
  */ exports.wrap = exports.done = wrap;
     exports.transfer = transfer;
-    exports.Type = $aSFhD;
+    exports.Type = $3oNNx;
     exports.coerce = coerce;
     exports.failed = failed;
     exports.unbox = unbox;
@@ -671,7 +671,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  */ function Result() {}
     /**
  * inherit from ResultCore
- */ Result.prototype = new $1FaDj;
+ */ Result.prototype = new $f7pAz;
     Result.prototype.constructor = Result;
     /**
  * Create a Result for a transformation of the value
@@ -765,19 +765,19 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  * @param {x} value
  * @return {Result}
  * @api public
- */ function coerce(value1) {
-        if (!(value1 instanceof $aSFhD)) return wrap(value1);
-        if (value1 instanceof Result) return value1;
+ */ function coerce(value) {
+        if (!(value instanceof $3oNNx)) return wrap(value);
+        if (value instanceof Result) return value;
         var result = new Result;
-        switch(value1.state){
+        switch(value.state){
             case "done":
-                result.write(value1.value);
+                result.write(value.value);
                 break;
             case "fail":
-                result.error(value1.value);
+                result.error(value.value);
                 break;
             default:
-                (value1.listen || listen).call(value1, function(value) {
+                (value.listen || listen).call(value, function(value) {
                     result.write(value);
                 }, function(error) {
                     result.error(error);
@@ -820,7 +820,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  * @param {Function} onError
  * @return {Any}
  */ function when(value, onValue, onError) {
-        if (value instanceof $aSFhD) switch(value.state){
+        if (value instanceof $3oNNx) switch(value.state){
             case "fail":
                 if (!onError) return value;
                 onValue = onError;
@@ -851,7 +851,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  * @param {Function} onValue
  * @param {Function} onError
  */ function read(value, onValue, onError) {
-        if (value instanceof $aSFhD) value.read(onValue, onError);
+        if (value instanceof $3oNNx) value.read(onValue, onError);
         else onValue(value);
     }
     /**
@@ -860,7 +860,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  * @param {Any} a
  * @param {Result} b
  */ function transfer(a, b) {
-        if (a instanceof $aSFhD) switch(a.state){
+        if (a instanceof $3oNNx) switch(a.state){
             case "done":
                 b.write(a.value);
                 break;
@@ -886,36 +886,36 @@ $3bb347d94bc6b420$var$parcelRequire.register("6PfD7", function(module1, exports)
  * @throws {Error} If given a pending result
  * @throws {Any} If given a failed result
  */ function unbox(value) {
-        if (!(value instanceof $aSFhD)) return value;
+        if (!(value instanceof $3oNNx)) return value;
         if (value.state == "done") return value.value;
         if (value.state == "fail") throw value.value;
         throw new Error("can't unbox a pending result");
     }
 });
-$3bb347d94bc6b420$var$parcelRequire.register("1FaDj", function(module1, exports) {
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $8nOcq = $3bb347d94bc6b420$var$parcelRequire("8nOcq");
-    module1.exports = $1361de47f06bb305$var$Result;
+$3bb347d94bc6b420$var$parcelRequire.register("f7pAz", function(module1, exports) {
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $4x3eu = $3bb347d94bc6b420$var$parcelRequire("4x3eu");
+    module1.exports = $b01b5bdbcf742f75$var$Result;
     /**
  * the result class
- */ function $1361de47f06bb305$var$Result() {}
+ */ function $b01b5bdbcf742f75$var$Result() {}
     /**
  * inherit from ResultType
- */ $1361de47f06bb305$var$Result.prototype = new $aSFhD;
+ */ $b01b5bdbcf742f75$var$Result.prototype = new $3oNNx;
     /**
  * default state
  * @type {String}
- */ $1361de47f06bb305$var$Result.prototype.state = "pending";
+ */ $b01b5bdbcf742f75$var$Result.prototype.state = "pending";
     /**
  * give `this` its value
  *
  * @param {x} value
  * @return {this}
- */ $1361de47f06bb305$var$Result.prototype.write = function(value) {
+ */ $b01b5bdbcf742f75$var$Result.prototype.write = function(value) {
         if (this.state == "pending") {
             this.state = "done";
             this.value = value;
-            this._onValue && $1361de47f06bb305$var$run(this, this._onValue);
+            this._onValue && $b01b5bdbcf742f75$var$run(this, this._onValue);
         }
         return this;
     };
@@ -924,11 +924,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("1FaDj", function(module1, exports)
  *
  * @param {x} reason
  * @return {this}
- */ $1361de47f06bb305$var$Result.prototype.error = function(reason) {
+ */ $b01b5bdbcf742f75$var$Result.prototype.error = function(reason) {
         if (this.state == "pending") {
             this.state = "fail";
             this.value = reason;
-            this._onError && $1361de47f06bb305$var$run(this, this._onError);
+            this._onError && $b01b5bdbcf742f75$var$run(this, this._onError);
         }
         return this;
     };
@@ -938,17 +938,17 @@ $3bb347d94bc6b420$var$parcelRequire.register("1FaDj", function(module1, exports)
  * @param {Function} onValue
  * @param {Function} onError
  * @return {this}
- */ $1361de47f06bb305$var$Result.prototype.read = function(onValue, onError) {
+ */ $b01b5bdbcf742f75$var$Result.prototype.read = function(onValue, onError) {
         switch(this.state){
             case "done":
-                onValue && $1361de47f06bb305$var$runFn(this, onValue);
+                onValue && $b01b5bdbcf742f75$var$runFn(this, onValue);
                 break;
             case "fail":
-                if (onError) $1361de47f06bb305$var$runFn(this, onError);
-                else $1361de47f06bb305$var$rethrow(this.value);
+                if (onError) $b01b5bdbcf742f75$var$runFn(this, onError);
+                else $b01b5bdbcf742f75$var$rethrow(this.value);
                 break;
             default:
-                this.listen(onValue, onError || $1361de47f06bb305$var$rethrow);
+                this.listen(onValue, onError || $b01b5bdbcf742f75$var$rethrow);
         }
         return this;
     };
@@ -958,11 +958,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("1FaDj", function(module1, exports)
  * @param {Function} onValue
  * @param {Function} onError
  * @return {this}
- */ $1361de47f06bb305$var$Result.prototype.listen = function(onValue, onError) {
-        onValue && $1361de47f06bb305$var$listen(this, "_onValue", onValue);
-        onError && $1361de47f06bb305$var$listen(this, "_onError", onError);
+ */ $b01b5bdbcf742f75$var$Result.prototype.listen = function(onValue, onError) {
+        onValue && $b01b5bdbcf742f75$var$listen(this, "_onValue", onValue);
+        onError && $b01b5bdbcf742f75$var$listen(this, "_onError", onError);
     };
-    function $1361de47f06bb305$var$listen(obj, prop, fn) {
+    function $b01b5bdbcf742f75$var$listen(obj, prop, fn) {
         var fns = obj[prop];
         if (!fns) obj[prop] = fn;
         else if (typeof fns == "function") obj[prop] = [
@@ -977,9 +977,9 @@ $3bb347d94bc6b420$var$parcelRequire.register("1FaDj", function(module1, exports)
  * @param {Function} fns
  * @param {ctx} Result
  * @api private
- */ function $1361de47f06bb305$var$run(ctx, fns) {
-        if (typeof fns == "function") $1361de47f06bb305$var$runFn(ctx, fns);
-        else for(var i = 0, len = fns.length; i < len;)$1361de47f06bb305$var$runFn(ctx, fns[i++]);
+ */ function $b01b5bdbcf742f75$var$run(ctx, fns) {
+        if (typeof fns == "function") $b01b5bdbcf742f75$var$runFn(ctx, fns);
+        else for(var i = 0, len = fns.length; i < len;)$b01b5bdbcf742f75$var$runFn(ctx, fns[i++]);
     }
     /**
  * run `fn` and re-throw any errors with a clean
@@ -999,23 +999,23 @@ $3bb347d94bc6b420$var$parcelRequire.register("1FaDj", function(module1, exports)
  * @param {Function} fn
  * @param {Result} ctx
  * @api private
- */ function $1361de47f06bb305$var$runFn(ctx, fn) {
+ */ function $b01b5bdbcf742f75$var$runFn(ctx, fn) {
         try {
             fn.call(ctx, ctx.value);
         } catch (e) {
-            $1361de47f06bb305$var$rethrow(e);
+            $b01b5bdbcf742f75$var$rethrow(e);
         }
     }
-    function $1361de47f06bb305$var$rethrow(error) {
-        $8nOcq(function() {
+    function $b01b5bdbcf742f75$var$rethrow(error) {
+        $4x3eu(function() {
             throw error;
         });
     }
 });
-$3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports) {
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $2FDcR = $3bb347d94bc6b420$var$parcelRequire("2FDcR");
-    var listen = $2FDcR.prototype.listen;
+$3bb347d94bc6b420$var$parcelRequire.register("1eroU", function(module1, exports) {
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $gpbpL = $3bb347d94bc6b420$var$parcelRequire("gpbpL");
+    var listen = $gpbpL.prototype.listen;
     /**
  * expose `Result`
  */ module1.exports = exports = Result;
@@ -1023,7 +1023,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  * expose helpers
  */ exports.wrap = exports.done = wrap;
     exports.transfer = transfer;
-    exports.Type = $aSFhD;
+    exports.Type = $3oNNx;
     exports.coerce = coerce;
     exports.failed = failed;
     exports.unbox = unbox;
@@ -1034,7 +1034,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  */ function Result() {}
     /**
  * inherit from ResultCore
- */ Result.prototype = new $2FDcR;
+ */ Result.prototype = new $gpbpL;
     Result.prototype.constructor = Result;
     /**
  * Create a Result for a transformation of the value
@@ -1128,19 +1128,19 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  * @param {x} value
  * @return {Result}
  * @api public
- */ function coerce(value1) {
-        if (!(value1 instanceof $aSFhD)) return wrap(value1);
-        if (value1 instanceof Result) return value1;
+ */ function coerce(value) {
+        if (!(value instanceof $3oNNx)) return wrap(value);
+        if (value instanceof Result) return value;
         var result = new Result;
-        switch(value1.state){
+        switch(value.state){
             case "done":
-                result.write(value1.value);
+                result.write(value.value);
                 break;
             case "fail":
-                result.error(value1.value);
+                result.error(value.value);
                 break;
             default:
-                (value1.listen || listen).call(value1, function(value) {
+                (value.listen || listen).call(value, function(value) {
                     result.write(value);
                 }, function(error) {
                     result.error(error);
@@ -1183,7 +1183,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  * @param {Function} onError
  * @return {Any}
  */ function when(value, onValue, onError) {
-        if (value instanceof $aSFhD) switch(value.state){
+        if (value instanceof $3oNNx) switch(value.state){
             case "fail":
                 if (!onError) return value;
                 onValue = onError;
@@ -1214,7 +1214,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  * @param {Function} onValue
  * @param {Function} onError
  */ function read(value, onValue, onError) {
-        if (value instanceof $aSFhD) value.read(onValue, onError);
+        if (value instanceof $3oNNx) value.read(onValue, onError);
         else onValue(value);
     }
     /**
@@ -1223,7 +1223,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  * @param {Any} a
  * @param {Result} b
  */ function transfer(a, b) {
-        if (a instanceof $aSFhD) switch(a.state){
+        if (a instanceof $3oNNx) switch(a.state){
             case "done":
                 b.write(a.value);
                 break;
@@ -1249,36 +1249,36 @@ $3bb347d94bc6b420$var$parcelRequire.register("3XQmB", function(module1, exports)
  * @throws {Error} If given a pending result
  * @throws {Any} If given a failed result
  */ function unbox(value) {
-        if (!(value instanceof $aSFhD)) return value;
+        if (!(value instanceof $3oNNx)) return value;
         if (value.state == "done") return value.value;
         if (value.state == "fail") throw value.value;
         throw new Error("can't unbox a pending result");
     }
 });
-$3bb347d94bc6b420$var$parcelRequire.register("2FDcR", function(module1, exports) {
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $8nOcq = $3bb347d94bc6b420$var$parcelRequire("8nOcq");
-    module1.exports = $1f1dd2b45df2c839$var$Result;
+$3bb347d94bc6b420$var$parcelRequire.register("gpbpL", function(module1, exports) {
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $4x3eu = $3bb347d94bc6b420$var$parcelRequire("4x3eu");
+    module1.exports = $bf17d5d4715a6b4f$var$Result;
     /**
  * the result class
- */ function $1f1dd2b45df2c839$var$Result() {}
+ */ function $bf17d5d4715a6b4f$var$Result() {}
     /**
  * inherit from ResultType
- */ $1f1dd2b45df2c839$var$Result.prototype = new $aSFhD;
+ */ $bf17d5d4715a6b4f$var$Result.prototype = new $3oNNx;
     /**
  * default state
  * @type {String}
- */ $1f1dd2b45df2c839$var$Result.prototype.state = "pending";
+ */ $bf17d5d4715a6b4f$var$Result.prototype.state = "pending";
     /**
  * give `this` its value
  *
  * @param {x} value
  * @return {this}
- */ $1f1dd2b45df2c839$var$Result.prototype.write = function(value) {
+ */ $bf17d5d4715a6b4f$var$Result.prototype.write = function(value) {
         if (this.state == "pending") {
             this.state = "done";
             this.value = value;
-            this._onValue && $1f1dd2b45df2c839$var$run(this, this._onValue);
+            this._onValue && $bf17d5d4715a6b4f$var$run(this, this._onValue);
         }
         return this;
     };
@@ -1287,11 +1287,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("2FDcR", function(module1, exports)
  *
  * @param {x} reason
  * @return {this}
- */ $1f1dd2b45df2c839$var$Result.prototype.error = function(reason) {
+ */ $bf17d5d4715a6b4f$var$Result.prototype.error = function(reason) {
         if (this.state == "pending") {
             this.state = "fail";
             this.value = reason;
-            this._onError && $1f1dd2b45df2c839$var$run(this, this._onError);
+            this._onError && $bf17d5d4715a6b4f$var$run(this, this._onError);
         }
         return this;
     };
@@ -1301,17 +1301,17 @@ $3bb347d94bc6b420$var$parcelRequire.register("2FDcR", function(module1, exports)
  * @param {Function} onValue
  * @param {Function} onError
  * @return {this}
- */ $1f1dd2b45df2c839$var$Result.prototype.read = function(onValue, onError) {
+ */ $bf17d5d4715a6b4f$var$Result.prototype.read = function(onValue, onError) {
         switch(this.state){
             case "done":
-                onValue && $1f1dd2b45df2c839$var$runFn(this, onValue);
+                onValue && $bf17d5d4715a6b4f$var$runFn(this, onValue);
                 break;
             case "fail":
-                if (onError) $1f1dd2b45df2c839$var$runFn(this, onError);
-                else $1f1dd2b45df2c839$var$rethrow(this.value);
+                if (onError) $bf17d5d4715a6b4f$var$runFn(this, onError);
+                else $bf17d5d4715a6b4f$var$rethrow(this.value);
                 break;
             default:
-                this.listen(onValue, onError || $1f1dd2b45df2c839$var$rethrow);
+                this.listen(onValue, onError || $bf17d5d4715a6b4f$var$rethrow);
         }
         return this;
     };
@@ -1321,11 +1321,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("2FDcR", function(module1, exports)
  * @param {Function} onValue
  * @param {Function} onError
  * @return {this}
- */ $1f1dd2b45df2c839$var$Result.prototype.listen = function(onValue, onError) {
-        onValue && $1f1dd2b45df2c839$var$listen(this, "_onValue", onValue);
-        onError && $1f1dd2b45df2c839$var$listen(this, "_onError", onError);
+ */ $bf17d5d4715a6b4f$var$Result.prototype.listen = function(onValue, onError) {
+        onValue && $bf17d5d4715a6b4f$var$listen(this, "_onValue", onValue);
+        onError && $bf17d5d4715a6b4f$var$listen(this, "_onError", onError);
     };
-    function $1f1dd2b45df2c839$var$listen(obj, prop, fn) {
+    function $bf17d5d4715a6b4f$var$listen(obj, prop, fn) {
         var fns = obj[prop];
         if (!fns) obj[prop] = fn;
         else if (typeof fns == "function") obj[prop] = [
@@ -1340,9 +1340,9 @@ $3bb347d94bc6b420$var$parcelRequire.register("2FDcR", function(module1, exports)
  * @param {Function} fns
  * @param {ctx} Result
  * @api private
- */ function $1f1dd2b45df2c839$var$run(ctx, fns) {
-        if (typeof fns == "function") $1f1dd2b45df2c839$var$runFn(ctx, fns);
-        else for(var i = 0, len = fns.length; i < len;)$1f1dd2b45df2c839$var$runFn(ctx, fns[i++]);
+ */ function $bf17d5d4715a6b4f$var$run(ctx, fns) {
+        if (typeof fns == "function") $bf17d5d4715a6b4f$var$runFn(ctx, fns);
+        else for(var i = 0, len = fns.length; i < len;)$bf17d5d4715a6b4f$var$runFn(ctx, fns[i++]);
     }
     /**
  * run `fn` and re-throw any errors with a clean
@@ -1362,46 +1362,46 @@ $3bb347d94bc6b420$var$parcelRequire.register("2FDcR", function(module1, exports)
  * @param {Function} fn
  * @param {Result} ctx
  * @api private
- */ function $1f1dd2b45df2c839$var$runFn(ctx, fn) {
+ */ function $bf17d5d4715a6b4f$var$runFn(ctx, fn) {
         try {
             fn.call(ctx, ctx.value);
         } catch (e) {
-            $1f1dd2b45df2c839$var$rethrow(e);
+            $bf17d5d4715a6b4f$var$rethrow(e);
         }
     }
-    function $1f1dd2b45df2c839$var$rethrow(error) {
-        $8nOcq(function() {
+    function $bf17d5d4715a6b4f$var$rethrow(error) {
+        $4x3eu(function() {
             throw error;
         });
     }
 });
-$3bb347d94bc6b420$var$parcelRequire.register("3e9qT", function(module1, exports) {
-    var $2599ff0ac61bc9ba$require$basename = $fuMQO$path.basename;
-    var $dyJh4 = $3bb347d94bc6b420$var$parcelRequire("dyJh4");
-    var $k4n58 = $3bb347d94bc6b420$var$parcelRequire("k4n58");
+$3bb347d94bc6b420$var$parcelRequire.register("2Hzhy", function(module1, exports) {
+    var $1f7af7340c686fe1$require$basename = $fuMQO$path.basename;
+    var $9XK2q = $3bb347d94bc6b420$var$parcelRequire("9XK2q");
+    var $lamlx = $3bb347d94bc6b420$var$parcelRequire("lamlx");
     /**
  * create a comparison of several implementations through
  * a single benchmark
  *
  * @param {String} name
  * @param {String} file absolute path
- */ function $2599ff0ac61bc9ba$var$Comparison(name, file) {
+ */ function $1f7af7340c686fe1$var$Comparison(name, file) {
         this.name = name;
         this.bench = file;
         this.benchs = [];
         this._loadname = "implementation";
     }
     // borrow from batch
-    $2599ff0ac61bc9ba$var$Comparison.prototype.reporter = $k4n58.prototype.reporter;
-    $2599ff0ac61bc9ba$var$Comparison.prototype.do = $k4n58.prototype.do;
-    $2599ff0ac61bc9ba$var$Comparison.prototype.run = $k4n58.prototype.run;
-    $2599ff0ac61bc9ba$var$Comparison.prototype.close = $k4n58.prototype.close;
+    $1f7af7340c686fe1$var$Comparison.prototype.reporter = $lamlx.prototype.reporter;
+    $1f7af7340c686fe1$var$Comparison.prototype.do = $lamlx.prototype.do;
+    $1f7af7340c686fe1$var$Comparison.prototype.run = $lamlx.prototype.run;
+    $1f7af7340c686fe1$var$Comparison.prototype.close = $lamlx.prototype.close;
     /**
  * change the name implementations are loaded under
  *
  * @param {String} name
  * @return {this}
- */ $2599ff0ac61bc9ba$var$Comparison.prototype.as = function(name) {
+ */ $1f7af7340c686fe1$var$Comparison.prototype.as = function(name) {
         this._loadname = name;
         return this;
     };
@@ -1411,43 +1411,43 @@ $3bb347d94bc6b420$var$parcelRequire.register("3e9qT", function(module1, exports)
  * @param {String} [name=basename(file)]
  * @param {String} file absolute path
  * @return {this}
- */ $2599ff0ac61bc9ba$var$Comparison.prototype.addFile = function(name, file) {
+ */ $1f7af7340c686fe1$var$Comparison.prototype.addFile = function(name, file) {
         if (!file) {
             file = name;
-            name = $2599ff0ac61bc9ba$require$basename(file).replace(/\.js$/, "");
+            name = $1f7af7340c686fe1$require$basename(file).replace(/\.js$/, "");
         }
-        this.benchs.push(new $dyJh4(name, this.bench, {
+        this.benchs.push(new $9XK2q(name, this.bench, {
             args: [].slice.call(arguments, 2),
             subject: this._loadname + ":" + file
         }));
         return this;
     };
-    module1.exports = $2599ff0ac61bc9ba$var$Comparison;
+    module1.exports = $1f7af7340c686fe1$var$Comparison;
 });
-$3bb347d94bc6b420$var$parcelRequire.register("k4n58", function(module1, exports) {
-    var $dyJh4 = $3bb347d94bc6b420$var$parcelRequire("dyJh4");
-    var $3sjZc = $3bb347d94bc6b420$var$parcelRequire("3sjZc");
-    var $6XdJs = $3bb347d94bc6b420$var$parcelRequire("6XdJs");
-    var $e9c615f5aa272039$var$relative = $fuMQO$path.relative, $e9c615f5aa272039$var$basename = $fuMQO$path.basename;
-    var $e9c615f5aa272039$var$cwd = process.cwd();
+$3bb347d94bc6b420$var$parcelRequire.register("lamlx", function(module1, exports) {
+    var $9XK2q = $3bb347d94bc6b420$var$parcelRequire("9XK2q");
+    var $96UMq = $3bb347d94bc6b420$var$parcelRequire("96UMq");
+    var $k7HqC = $3bb347d94bc6b420$var$parcelRequire("k7HqC");
+    var $f68bddad48ce0ccb$var$relative = $fuMQO$path.relative, $f68bddad48ce0ccb$var$basename = $fuMQO$path.basename;
+    var $f68bddad48ce0ccb$var$cwd = process.cwd();
     /**
  * A grouping of benchmarks
  *
  * @param {String} name
- */ function $e9c615f5aa272039$var$Batch(name) {
+ */ function $f68bddad48ce0ccb$var$Batch(name) {
         this.name = name;
         this.benchs = [];
     }
     // borrow from normal benchmark
-    $e9c615f5aa272039$var$Batch.prototype.reporter = $3sjZc.prototype.reporter;
+    $f68bddad48ce0ccb$var$Batch.prototype.reporter = $96UMq.prototype.reporter;
     /**
  * create a same process bench
  *
  * @param {String} name
  * @param {Function} fn
- */ $e9c615f5aa272039$var$Batch.prototype.add = function(name, fn) {
+ */ $f68bddad48ce0ccb$var$Batch.prototype.add = function(name, fn) {
         if (typeof fn == "string") return this.addFile.apply(this, arguments);
-        this.benchs.push(new $3sjZc(name, fn));
+        this.benchs.push(new $96UMq(name, fn));
         return this;
     };
     /**
@@ -1455,15 +1455,15 @@ $3bb347d94bc6b420$var$parcelRequire.register("k4n58", function(module1, exports)
  *
  * @param {String} [name=path]
  * @param {String} path to the file
- */ $e9c615f5aa272039$var$Batch.prototype.addFile = function(name, path1) {
-        if (!path1) {
-            path1 = name;
-            name = $e9c615f5aa272039$var$basename(path1).replace(/\.js$/, "");
+ */ $f68bddad48ce0ccb$var$Batch.prototype.addFile = function(name, path) {
+        if (!path) {
+            path = name;
+            name = $f68bddad48ce0ccb$var$basename(path).replace(/\.js$/, "");
         }
         var opts = {
             args: [].slice.call(arguments, 2)
         };
-        this.benchs.push(new $dyJh4(name, path1, opts));
+        this.benchs.push(new $9XK2q(name, path, opts));
         return this;
     };
     /**
@@ -1471,14 +1471,14 @@ $3bb347d94bc6b420$var$parcelRequire.register("k4n58", function(module1, exports)
  *
  * @param {Number} iters
  * @return {Promise} array of results
- */ $e9c615f5aa272039$var$Batch.prototype.do = function(iters) {
-        return $6XdJs(this.benchs, function(bench) {
+ */ $f68bddad48ce0ccb$var$Batch.prototype.do = function(iters) {
+        return $k7HqC(this.benchs, function(bench) {
             return bench.do(iters);
         });
     };
     /**
  * do() then pass results to the reporter
- */ $e9c615f5aa272039$var$Batch.prototype.run = function(iterations) {
+ */ $f68bddad48ce0ccb$var$Batch.prototype.run = function(iterations) {
         var self1 = this;
         if (typeof this._reporter != "object") throw new Error("invalid reporter");
         return this.do(iterations).then(function(results) {
@@ -1488,24 +1488,24 @@ $3bb347d94bc6b420$var$parcelRequire.register("k4n58", function(module1, exports)
     };
     /**
  * clean up. child processes need to be destroyed
- */ $e9c615f5aa272039$var$Batch.prototype.close = function() {
+ */ $f68bddad48ce0ccb$var$Batch.prototype.close = function() {
         this.benchs.forEach(function(bench) {
             if ("close" in bench) bench.close();
         });
     };
-    module1.exports = $e9c615f5aa272039$var$Batch;
+    module1.exports = $f68bddad48ce0ccb$var$Batch;
 });
-$3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports) {
-    var $28437d72cdad467d$var$__dirname1 = $fuMQO$path.resolve($3bb347d94bc6b420$var$$parcel$__dirname, "");
-    var $bdN76 = $3bb347d94bc6b420$var$parcelRequire("bdN76");
-    var $28437d72cdad467d$require$Result = $bdN76.default;
+$3bb347d94bc6b420$var$parcelRequire.register("96UMq", function(module1, exports) {
+    var $6a20b7e8ef6a6df0$var$$parcel$__dirname = $fuMQO$path.resolve($3bb347d94bc6b420$var$$parcel$__dirname, "");
+    var $2XxU3 = $3bb347d94bc6b420$var$parcelRequire("2XxU3");
+    var $6a20b7e8ef6a6df0$require$Result = $2XxU3.default;
     /**
  * Benchmark constructor.
  *
  * @param {String} name
  * @param {Function} fn
  * @constructor
- */ function $28437d72cdad467d$var$Benchmark(name, fn) {
+ */ function $6a20b7e8ef6a6df0$var$Benchmark(name, fn) {
         this._name = name;
         this._fn = fn;
         this._async = fn.length > 1;
@@ -1515,8 +1515,8 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  *
  * @type {Object} reporter
  * @api public
- */ $28437d72cdad467d$var$Benchmark.prototype.reporter = function(reporter) {
-        if (typeof reporter == "string") this._reporter = new (require($28437d72cdad467d$var$__dirname1 + "/reporters/" + reporter));
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.reporter = function(reporter) {
+        if (typeof reporter == "string") this._reporter = new (require($6a20b7e8ef6a6df0$var$$parcel$__dirname + "/reporters/" + reporter));
         else if (typeof reporter == "function") this._reporter = {
             report: reporter
         };
@@ -1528,7 +1528,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  * Delegate report to the reporter.
  *
  * @api private
- */ $28437d72cdad467d$var$Benchmark.prototype.report = function(res) {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.report = function(res) {
         this._reporter.report(res.name, res.total, res.iterations);
     };
     /**
@@ -1536,7 +1536,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  *
  * @param {Number} iterations
  * @api public
- */ $28437d72cdad467d$var$Benchmark.prototype.run = function(iterations) {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.run = function(iterations) {
         if (this._async) return this.do(iterations).then(this.report.bind(this));
         else this.report(this.do(iterations));
     };
@@ -1545,7 +1545,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  *
  * @param {Number} iterations
  * @api public
- */ $28437d72cdad467d$var$Benchmark.prototype.do = function(iterations) {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.do = function(iterations) {
         if (iterations < 0) throw new Error("can't do " + iterations + " iterations");
         var method = this._async ? "async" : "sync";
         return this[method](iterations, this._fn);
@@ -1554,14 +1554,14 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  * Start the timer.
  *
  * @api private
- */ $28437d72cdad467d$var$Benchmark.prototype.start = function() {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.start = function() {
         this._start = process.hrtime();
     };
     /**
  * Stop the timer.
  *
  * @api private
- */ $28437d72cdad467d$var$Benchmark.prototype.stop = function() {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.stop = function() {
         this._end = process.hrtime(this._start);
     };
     /**
@@ -1569,7 +1569,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  *
  * @returns {Number}
  * @api private
- */ $28437d72cdad467d$var$Benchmark.prototype.result = function() {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.result = function() {
         return {
             name: this._name,
             total: this._end[0] * 1e9 + this._end[1],
@@ -1583,7 +1583,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  * @param {Function} function to be benchmarked
  * @returns {Object} results
  * @api private
- */ $28437d72cdad467d$var$Benchmark.prototype.sync = function(iterations, fn) {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.sync = function(iterations, fn) {
         this._iterations = iterations;
         this.start();
         for(var i = 1; i <= iterations; i++)fn(i);
@@ -1596,17 +1596,17 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  * @param {Number} iterations
  * @param {Function} function to be benchmarked
  * @api public
- */ $28437d72cdad467d$var$Benchmark.prototype.parallel = function(iterations, fn) {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.parallel = function(iterations, fn) {
         this._iterations = iterations;
         var pending = iterations;
         var self1 = this;
-        var result = new $28437d72cdad467d$require$Result("pending");
+        var result = new $6a20b7e8ef6a6df0$require$Result("pending");
         if (iterations <= 0) done();
         this.start();
         try {
             for(var i = 1; i <= iterations; i++)fn(i, done);
-        } catch (e1) {
-            result.error(e1);
+        } catch (e) {
+            result.error(e);
         }
         function done(e) {
             if (e) return result.error(e);
@@ -1623,11 +1623,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
  * @param {Number} iterations
  * @param {Function} function to be benchmarked
  * @api private
- */ $28437d72cdad467d$var$Benchmark.prototype.async = function(iterations, fn) {
+ */ $6a20b7e8ef6a6df0$var$Benchmark.prototype.async = function(iterations, fn) {
         this._iterations = iterations;
         var self1 = this;
         var i = 1;
-        var result = new $28437d72cdad467d$require$Result("pending");
+        var result = new $6a20b7e8ef6a6df0$require$Result("pending");
         var setImm = typeof setImmediate !== "undefined" ? setImmediate : process.nextTick;
         function next(e) {
             if (e) return result.error(e);
@@ -1649,31 +1649,31 @@ $3bb347d94bc6b420$var$parcelRequire.register("3sjZc", function(module1, exports)
     };
     /**
  * Expose `Benchmark`.
- */ module1.exports = $28437d72cdad467d$var$Benchmark;
+ */ module1.exports = $6a20b7e8ef6a6df0$var$Benchmark;
 });
-$3bb347d94bc6b420$var$parcelRequire.register("6XdJs", function(module1, exports) {
-    var $1dzKW = $3bb347d94bc6b420$var$parcelRequire("1dzKW");
-    var $5102e7b0bebd31d7$require$each = $1dzKW.plain;
-    var $aSFhD = $3bb347d94bc6b420$var$parcelRequire("aSFhD");
-    var $2j5ia = $3bb347d94bc6b420$var$parcelRequire("2j5ia");
-    module1.exports = $2j5ia(function(obj, fn, ctx) {
+$3bb347d94bc6b420$var$parcelRequire.register("k7HqC", function(module1, exports) {
+    var $6SZBU = $3bb347d94bc6b420$var$parcelRequire("6SZBU");
+    var $ea66260aa3a170d5$require$each = $6SZBU.plain;
+    var $3oNNx = $3bb347d94bc6b420$var$parcelRequire("3oNNx");
+    var $kryL1 = $3bb347d94bc6b420$var$parcelRequire("kryL1");
+    module1.exports = $kryL1(function(obj, fn, ctx) {
         var newVal = typeof obj.length == "number" ? new Array(obj.length) : new Object;
-        return $5102e7b0bebd31d7$require$each(obj, function(value1, key) {
-            value1 = fn.call(this, value1, key);
-            if (value1 instanceof $aSFhD) return value1.read(function(value) {
+        return $ea66260aa3a170d5$require$each(obj, function(value, key) {
+            value = fn.call(this, value, key);
+            if (value instanceof $3oNNx) return value.read(function(value) {
                 newVal[key] = value;
-            }, $5102e7b0bebd31d7$var$ignore);
-            else newVal[key] = value1;
+            }, $ea66260aa3a170d5$var$ignore);
+            else newVal[key] = value;
         }, ctx).yield(newVal);
     });
-    function $5102e7b0bebd31d7$var$ignore() {
+    function $ea66260aa3a170d5$var$ignore() {
     // ignore errors
     }
 });
-$3bb347d94bc6b420$var$parcelRequire.register("1dzKW", function(module1, exports) {
-    var $2j5ia = $3bb347d94bc6b420$var$parcelRequire("2j5ia");
-    var $3XQmB = $3bb347d94bc6b420$var$parcelRequire("3XQmB");
-    var $0e32bdc8e3211a67$var$when = $3XQmB.read;
+$3bb347d94bc6b420$var$parcelRequire.register("6SZBU", function(module1, exports) {
+    var $kryL1 = $3bb347d94bc6b420$var$parcelRequire("kryL1");
+    var $1eroU = $3bb347d94bc6b420$var$parcelRequire("1eroU");
+    var $503793ca8cf61ad1$var$when = $1eroU.read;
     /**
  * Asynchronous but sequential each
  *
@@ -1681,10 +1681,10 @@ $3bb347d94bc6b420$var$parcelRequire.register("1dzKW", function(module1, exports)
  * @param {Function} fn(value, key)
  * @param {Object} [context]
  * @return {Result}
- */ module1.exports = $2j5ia(function(obj, fn, ctx) {
-        if (obj == null) return $3XQmB.wrap();
+ */ module1.exports = $kryL1(function(obj, fn, ctx) {
+        if (obj == null) return $1eroU.wrap();
         var pending = obj.length;
-        var result = new $3XQmB;
+        var result = new $1eroU;
         var i = 0;
         var fail = function(e) {
             result.error(e);
@@ -1697,11 +1697,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("1dzKW", function(module1, exports)
             } catch (e) {
                 return fail(e);
             }
-            $0e32bdc8e3211a67$var$when(ret, next, fail);
+            $503793ca8cf61ad1$var$when(ret, next, fail);
         };
         else {
             var keys = [];
-            for(var k1 in obj)keys.push(k1);
+            for(var k in obj)keys.push(k);
             var pending = keys.length;
             var next = function() {
                 if (i === pending) return result.write();
@@ -1711,19 +1711,19 @@ $3bb347d94bc6b420$var$parcelRequire.register("1dzKW", function(module1, exports)
                 } catch (e) {
                     return fail(e);
                 }
-                $0e32bdc8e3211a67$var$when(ret, next, fail);
+                $503793ca8cf61ad1$var$when(ret, next, fail);
             };
         }
         next();
         return result;
     });
 });
-$3bb347d94bc6b420$var$parcelRequire.register("2j5ia", function(module1, exports) {
-    var $6PfD7 = $3bb347d94bc6b420$var$parcelRequire("6PfD7");
-    var $1ae175fdca7e315a$var$transfer = $6PfD7.transfer;
-    var $1ae175fdca7e315a$var$ResultType = $6PfD7.Type;
-    var $1ae175fdca7e315a$var$failed = $6PfD7.failed;
-    var $1ae175fdca7e315a$var$read = $6PfD7.read;
+$3bb347d94bc6b420$var$parcelRequire.register("kryL1", function(module1, exports) {
+    var $lC0pm = $3bb347d94bc6b420$var$parcelRequire("lC0pm");
+    var $ee214a636acc392a$var$transfer = $lC0pm.transfer;
+    var $ee214a636acc392a$var$ResultType = $lC0pm.Type;
+    var $ee214a636acc392a$var$failed = $lC0pm.failed;
+    var $ee214a636acc392a$var$read = $lC0pm.read;
     /**
  * decorate `fn` so it can receive promises as arguments. Return
  * values will be unboxed wherever possible however errors will
@@ -1739,23 +1739,23 @@ $3bb347d94bc6b420$var$parcelRequire.register("2j5ia", function(module1, exports)
         function decorated() {
             var i = arguments.length;
             // scan for Results
-            while(i--)if (arguments[i] instanceof $1ae175fdca7e315a$var$ResultType) {
+            while(i--)if (arguments[i] instanceof $ee214a636acc392a$var$ResultType) {
                 var self1 = this;
                 var args = arguments;
-                var result = new $6PfD7;
+                var result = new $lC0pm;
                 var fail = function(e) {
                     result.error(e);
                 };
                 var next = function(value) {
                     args[i] = value;
-                    if (i) return $1ae175fdca7e315a$var$read(args[--i], next, fail);
+                    if (i) return $ee214a636acc392a$var$read(args[--i], next, fail);
                     try {
                         value = fn.apply(self1, args);
                     } catch (e) {
                         return result.error(e);
                     }
                     if (value === undefined && self1 instanceof decorated) return result.write(self1);
-                    $1ae175fdca7e315a$var$transfer(value, result);
+                    $ee214a636acc392a$var$transfer(value, result);
                 };
                 args[i].read(next, fail);
                 // unbox if possible
@@ -1765,7 +1765,7 @@ $3bb347d94bc6b420$var$parcelRequire.register("2j5ia", function(module1, exports)
             try {
                 result = fn.apply(this, arguments);
             } catch (e) {
-                return $1ae175fdca7e315a$var$failed(e);
+                return $ee214a636acc392a$var$failed(e);
             }
             // used as a constructor
             if (result === undefined && this instanceof decorated) return this;
@@ -1774,9 +1774,11 @@ $3bb347d94bc6b420$var$parcelRequire.register("2j5ia", function(module1, exports)
         return decorated;
     };
 });
-var $3bb347d94bc6b420$var$$00c2aaeb49c9d207$var$__dirname1 = $fuMQO$path.resolve($3bb347d94bc6b420$var$$parcel$__dirname, "");
-var $3bb347d94bc6b420$var$$3sjZc = $3bb347d94bc6b420$var$parcelRequire("3sjZc");
-var $3bb347d94bc6b420$var$$k4n58 = $3bb347d94bc6b420$var$parcelRequire("k4n58");
+/**
+ * Benchmark classes.
+ */ var $3bb347d94bc6b420$var$$971338841c238149$var$$parcel$__dirname = $fuMQO$path.resolve($3bb347d94bc6b420$var$$parcel$__dirname, "");
+var $3bb347d94bc6b420$var$$96UMq = $3bb347d94bc6b420$var$parcelRequire("96UMq");
+var $3bb347d94bc6b420$var$$lamlx = $3bb347d94bc6b420$var$parcelRequire("lamlx");
 /**
  * Benchmark factory. If you pass one argument and
  * it is a string a batch will be returned. If its
@@ -1790,26 +1792,26 @@ var $3bb347d94bc6b420$var$$k4n58 = $3bb347d94bc6b420$var$parcelRequire("k4n58");
  */ module.exports = function(name, fn) {
     if (!arguments.length) throw new Error("must at least supply a function to bench");
     if (!fn) {
-        if (typeof name == "string") return new $3bb347d94bc6b420$var$$k4n58(name).reporter("table");
+        if (typeof name == "string") return new $3bb347d94bc6b420$var$$lamlx(name).reporter("table");
         fn = name, name = fn.name || "anonymous";
     }
-    return new $3bb347d94bc6b420$var$$3sjZc(name, fn).reporter("cli");
+    return new $3bb347d94bc6b420$var$$96UMq(name, fn).reporter("cli");
 };
 /**
  * Expose `Benchmark`.
- */ module.exports.Benchmark = $3bb347d94bc6b420$var$$3sjZc;
+ */ module.exports.Benchmark = $3bb347d94bc6b420$var$$96UMq;
 /**
  * Expose `Reporter`.
- */ module.exports.Reporter = require(`${$3bb347d94bc6b420$var$$00c2aaeb49c9d207$var$__dirname1}/reporters/cli`);
+ */ module.exports.Reporter = require(`${$3bb347d94bc6b420$var$$971338841c238149$var$$parcel$__dirname}/reporters/cli`);
 /**
  * Expose `Batch`.
- */ module.exports.Batch = $3bb347d94bc6b420$var$$k4n58;
+ */ module.exports.Batch = $3bb347d94bc6b420$var$$lamlx;
 /**
  * Expose `ChildBench`
- */ module.exports.ChildBench = $3bb347d94bc6b420$var$parcelRequire("dyJh4");
+ */ module.exports.ChildBench = $3bb347d94bc6b420$var$parcelRequire("9XK2q");
 /**
  * Expose `Comparison`
- */ module.exports.Comparison = $3bb347d94bc6b420$var$parcelRequire("3e9qT");
+ */ module.exports.Comparison = $3bb347d94bc6b420$var$parcelRequire("2Hzhy");
 
 });
 

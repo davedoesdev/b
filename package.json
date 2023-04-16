@@ -1,6 +1,6 @@
 {
   "name": "@davedoesdev/b",
-  "version": "5.0.1",
+  "version": "5.0.2",
   "description": "Benchmarks for Node.js.",
   "keywords": [
     "benchmarks",
@@ -16,11 +16,12 @@
   "main": "lib/main.js",
   "child_main": "lib/child-bench/main.js",
   "examples_main": "examples/main.js",
+  "bench_main": "bin/bench_main.js",
   "engines": {
     "node": ">= 16"
   },
   "bin": {
-    "bench": "bin/bench"
+    "bench": "bin/bench_main.js"
   },
   "dependencies": {
     "cli-table": "^0.3.11",
@@ -54,6 +55,10 @@
       "source": "examples/index.js",
       "includeNodeModules": true,
       "isLibrary": true
+    },
+    "bench_main": {
+      "source": "bin/bench.js",
+      "includeNodeModules": true
     }
   }
 }
