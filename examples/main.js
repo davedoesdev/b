@@ -3,23 +3,18 @@ var $fuMQO$fs = require("fs");
 var $fuMQO$child_process = require("child_process");
 var $fuMQO$crypto = require("crypto");
 
-var $parcel$global =
-typeof globalThis !== 'undefined'
-  ? globalThis
-  : typeof self !== 'undefined'
-  ? self
-  : typeof window !== 'undefined'
-  ? window
-  : typeof global !== 'undefined'
-  ? global
-  : {};
+
+      var $parcel$global = globalThis;
+    
 function $parcel$interopDefault(a) {
   return a && a.__esModule ? a.default : a;
 }
+
 var $parcel$modules = {};
 var $parcel$inits = {};
 
 var parcelRequire = $parcel$global["parcelRequire0a1e"];
+
 if (parcelRequire == null) {
   parcelRequire = function(id) {
     if (id in $parcel$modules) {
@@ -44,7 +39,9 @@ if (parcelRequire == null) {
 
   $parcel$global["parcelRequire0a1e"] = parcelRequire;
 }
-parcelRequire.register("1UQib", function(module, exports) {
+
+var parcelRegister = parcelRequire.register;
+parcelRegister("1UQib", function(module, exports) {
 module.exports = function(i) {
     var start = Date.now();
     while(Date.now() - start < 10);
@@ -52,14 +49,14 @@ module.exports = function(i) {
 
 });
 
-parcelRequire.register("jp34F", function(module, exports) {
+parcelRegister("jp34F", function(module, exports) {
 module.exports = function(i, done) {
     setTimeout(done, 10);
 };
 
 });
 
-parcelRequire.register("fxB19", function(module, exports) {
+parcelRegister("fxB19", function(module, exports) {
 /**
  * this benchmark can also be run with the following command
  * though you can't set the name of a comparison benchmark
@@ -83,7 +80,7 @@ $fuMQO$fs.readdirSync($b506a6fe2c2f79b7$var$imps).forEach(function(name) {
 module.exports = $b506a6fe2c2f79b7$var$batch.run(1000);
 
 });
-parcelRequire.register("57Mzi", function(module, exports) {
+parcelRegister("57Mzi", function(module, exports) {
 
 var $3bb347d94bc6b420$var$$parcel$__dirname = $fuMQO$path.resolve(__dirname, "../lib");
 

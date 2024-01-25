@@ -3,7 +3,10 @@
  * Support
  */
 
-var should = require('chai').should();
+var should;
+before(async () => {
+    should = (await import('chai')).should();
+});
 
 /**
  * Fake Stream.

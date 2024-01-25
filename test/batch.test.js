@@ -1,6 +1,10 @@
 
-var should = require('chai').should()
+var should
   , { Batch } = require('..')
+
+before(async () => {
+    should = (await import('chai')).should();
+});
 
 var sync = __dirname + '/support/sync-file.js'
 var async = __dirname + '/support/async-file.js'

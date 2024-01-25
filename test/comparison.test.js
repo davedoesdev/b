@@ -1,7 +1,11 @@
 
 var exec = require('child_process').exec
-  , should = require('chai').should()
+  , should
   , path = require('path')
+
+before(async () => {
+  should = (await import('chai')).should()
+});
 
 describe('comparison', function () {
   it('should work with files', function (done) {

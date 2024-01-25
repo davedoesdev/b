@@ -3,8 +3,12 @@
  * Support
  */
 
-var should = require('chai').should()
+var should
   , CLI = require('../lib/reporters/cli')
+
+before(async () => {
+    should = (await import('chai')).should();
+});
 
 /**
  * Test Reporter
